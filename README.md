@@ -1,22 +1,9 @@
-# Kasir Warung — Tahap 1
+# DEDIKASI UNTUK PARA PEDAGANG WARUNG MADURA 24 JAM (ONLY CLOSE WHILE KIAMAT)
 
-Aplikasi kasir offline untuk warung kelontong / Warung Madura.
-Tahap 1: setup project, database SQLite, dan CRUD Produk.
+Aplikasi kasir offline sederhana yang dibuat khusus untuk para pejuang warung Madura — buka 24 jam, gak kenal libur, gak kenal lelah. Semoga aplikasi ini bisa bantu urusan catat-mencatat biar fokus jualan aja. 🙏
 
-## Cara menjalankan
+## Screenshot
 
-1. Pastikan project ini sudah jadi Flutter project (kalau baru clone folder `lib/` & `pubspec.yaml` ini ke dalam project Flutter kosong):
-   ```bash
-   flutter create kasir_warung
-   # lalu replace folder lib/ dan pubspec.yaml dengan yang ada di sini
-   ```
-2. Install dependency:
-   ```bash
-   flutter pub get
-   ```
-3. Jalankan di emulator/HP:
-   ```bash
-   flutter run
-   ```
-
-Database `kasir.db` akan otomatis dibuat di penyimpanan aplikasi saat pertama kali dijalankan — tidak perlu setup manual apa pun.
+| Kasir | Dashboard | Laporan |
+|-------|-----------|---------|
+| ![Kasir](screenshots/kasir.jpg) | ![Dashboard](screenshots/dashboard.jpg) | ![Laporan](screenshots/laporan.jpg) |
