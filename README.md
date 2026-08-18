@@ -25,6 +25,6 @@ Gak perlu internet, gak perlu ribet, tinggal buka HP, catat, laku, cuan. Selama 
 - SQLite (sqflite) — database lokal, semua data aman tersimpan di HP
 - Provider — state management
 
-## Kenapa Dibuat
+## Note
 
 Karena warung Madura adalah pilar peradaban 24 jam yang keberadaannya gak pernah diragukan. Semoga aplikasi kecil ini bisa jadi bentuk terima kasih ke mereka yang selalu siap sedia jam berapapun kita butuh. 🫡
